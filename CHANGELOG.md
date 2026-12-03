@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/MapColonies/geoserver/compare/v1.0.1...v1.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **ci:** don't persist checkout credentials in build and push ([#13](https://github.com/MapColonies/geoserver/issues/13)) ([97671ec](https://github.com/MapColonies/geoserver/commit/97671ec011d47f81540cb9e7b6139dc177a10486))
+
 ## [1.0.1](https://github.com/MapColonies/geoserver/compare/v1.0.0...v1.0.1) (2026-11-14)
 
 
